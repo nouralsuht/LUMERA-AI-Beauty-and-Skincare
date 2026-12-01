@@ -1,4 +1,20 @@
-# LUMERA | AI Beauty & Skincare
+<h1 align="center">LUMERA · AI Beauty &amp; Skincare</h1>
+
+<p align="center">
+  <img src="client/public/images/hero-after-wide.webp" alt="LUMERA virtual makeup and skincare preview" width="850">
+</p>
+
+<p align="center">
+  <img alt="React" src="https://img.shields.io/badge/React-75485D?style=flat-square&amp;logo=react&amp;logoColor=FFFFFF">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5B3B50?style=flat-square&amp;logo=typescript&amp;logoColor=FFFFFF">
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-75485D?style=flat-square&amp;logo=laravel&amp;logoColor=FFFFFF">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-EACDD5?style=flat-square&amp;logo=mysql&amp;logoColor=392637">
+  <img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-EACDD5?style=flat-square&amp;logo=mediapipe&amp;logoColor=392637">
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> · <a href="#tech-stack">Tech stack</a> · <a href="#run-locally">Run locally</a>
+</p>
 
 LUMERA is a full-stack beauty application that combines photo-based skincare insights, virtual makeup, and a personal product shelf. Its skin analysis describes visible cosmetic features and offers general skincare guidance.
 
