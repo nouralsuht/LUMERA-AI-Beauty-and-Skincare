@@ -1,0 +1,465 @@
+openapi: 3.1.0
+info:
+  title: Api
+  version: 0.1.0
+  description: LUMÉRA personal beauty API
+servers:
+  - url: /api
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/HealthStatus" }
+  /beauty/summary:
+    get:
+      operationId: getBeautySummary
+      responses:
+        "200":
+          description: Personal overview; empty for visitors
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/BeautySummary" }
+  /beauty/profile:
+    put:
+      operationId: saveBeautyProfile
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/BeautyProfile" }
+      responses:
+        "200":
+          description: Saved
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/BeautyProfile" }
+  /beauty/analyses:
+    get:
+      operationId: listSkinAnalyses
+      responses:
+        "200":
+          description: Your analyses, newest first
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/SkinAnalysis" }
+    post:
+      operationId: analyzeSkin
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/SkinPhotoInput" }
+      responses:
+        "201":
+          description: AI cosmetic observations, not a diagnosis
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/SkinAnalysis" }
+  /beauty/analyses/{id}:
+    delete:
+      operationId: deleteSkinAnalysis
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      responses:
+        "204": { description: Deleted }
+  /beauty/products:
+    get:
+      operationId: listBeautyProducts
+      responses:
+        "200":
+          description: Your shelf
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/BeautyProduct" }
+    post:
+      operationId: addBeautyProduct
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ProductInput" }
+      responses:
+        "201":
+          description: Added
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/BeautyProduct" }
+  /beauty/products/read:
+    post:
+      operationId: readProductLabel
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ProductPhotoInput" }
+      responses:
+        "200":
+          description: Unverified extraction for user confirmation
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ProductReading" }
+  /beauty/products/{id}:
+    put:
+      operationId: updateBeautyProduct
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ProductInput" }
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/BeautyProduct" }
+    delete:
+      operationId: deleteBeautyProduct
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      responses:
+        "204": { description: Deleted }
+  /beauty/routine:
+    get:
+      operationId: getBeautyRoutine
+      responses:
+        "200":
+          description: Latest routine or null
+          content:
+            application/json:
+              schema:
+                anyOf:
+                  - { $ref: "#/components/schemas/BeautyRoutine" }
+                  - { type: "null" }
+    post:
+      operationId: generateBeautyRoutine
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/RoutineInput" }
+      responses:
+        "201":
+          description: Personalized routine
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/BeautyRoutine" }
+  /beauty/recommendations:
+    get:
+      operationId: getBeautyRecommendations
+      responses:
+        "200":
+          description: Real catalog options for the latest personalized routine
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/CatalogRecommendations" }
+        "401":
+          description: Sign in required
+  /beauty/reminders:
+    get:
+      operationId: getBeautyReminders
+      responses:
+        "200":
+          description: Reminder settings
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ReminderSettings" }
+    put:
+      operationId: saveBeautyReminders
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ReminderSettings" }
+      responses:
+        "200":
+          description: Saved
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ReminderSettings" }
+  /beauty/looks:
+    get:
+      operationId: listMakeupLooks
+      responses:
+        "200":
+          description: Saved makeup settings, never face photos
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/MakeupLook" }
+    post:
+      operationId: saveMakeupLook
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LookInput" }
+      responses:
+        "201":
+          description: Saved
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/MakeupLook" }
+  /beauty/looks/{id}:
+    put:
+      operationId: updateMakeupLook
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LookInput" }
+      responses:
+        "200":
+          description: Look updated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/MakeupLook" }
+    delete:
+      operationId: deleteMakeupLook
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      responses:
+        "204": { description: Deleted }
+  /beauty/data:
+    delete:
+      operationId: deleteBeautyData
+      responses:
+        "204": { description: All beauty data deleted; sign-in account remains }
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      required: [status]
+      properties:
+        status: { type: string }
+    BeautyProfile:
+      type: object
+      required: [skinFeel, concerns, sensitivity, currentCare, lifestyle, safety, language, budget, country]
+      properties:
+        skinFeel: { type: string, maxLength: 200 }
+        concerns: { type: array, maxItems: 10, items: { type: string, maxLength: 100 } }
+        sensitivity: { type: string, maxLength: 500 }
+        currentCare: { type: string, maxLength: 1000 }
+        lifestyle: { type: string, maxLength: 1000 }
+        safety: { type: string, enum: [none, pregnant, breastfeeding, prescription, unsure] }
+        language: { type: string, enum: [en, ar] }
+        budget: { type: string, maxLength: 100 }
+        country: { type: string, maxLength: 100 }
+    BeautySummary:
+      type: object
+      required: [signedIn, analysesCount, productsCount, looksCount, aiUsed, aiLimit, aiRemaining, resetAt, billingAvailable, profile, latestAnalysis, routine]
+      properties:
+        signedIn: { type: boolean }
+        analysesCount: { type: integer }
+        productsCount: { type: integer }
+        looksCount: { type: integer }
+        aiUsed: { type: integer }
+        aiLimit: { type: integer }
+        aiRemaining: { type: integer }
+        resetAt: { type: string }
+        billingAvailable: { type: boolean }
+        profile:
+          anyOf: [{ $ref: "#/components/schemas/BeautyProfile" }, { type: "null" }]
+        latestAnalysis:
+          anyOf: [{ $ref: "#/components/schemas/SkinAnalysis" }, { type: "null" }]
+        routine:
+          anyOf: [{ $ref: "#/components/schemas/BeautyRoutine" }, { type: "null" }]
+    SkinPhotoInput:
+      type: object
+      required: [image, consent, profile]
+      properties:
+        image: { type: string, maxLength: 12000000 }
+        consent: { type: boolean }
+        profile: { $ref: "#/components/schemas/BeautyProfile" }
+    Observation:
+      type: object
+      required: [name, description, visibility]
+      properties:
+        name: { type: string }
+        description: { type: string }
+        visibility: { type: string, enum: [not_visible, slight, noticeable, uncertain] }
+    SkinAnalysis:
+      type: object
+      required: [id, createdAt, usable, summary, skinType, observations, suggestions, limitations, seekProfessional, language]
+      properties:
+        id: { type: integer }
+        createdAt: { type: string }
+        usable: { type: boolean }
+        summary: { type: string }
+        skinType: { type: string }
+        observations: { type: array, items: { $ref: "#/components/schemas/Observation" } }
+        suggestions: { type: array, items: { type: string } }
+        limitations: { type: string }
+        seekProfessional: { type: string }
+        language: { type: string }
+    ProductInput:
+      type: object
+      required: [name, brand, category, ingredients, instructions, confirmed]
+      properties:
+        name: { type: string, minLength: 1, maxLength: 200 }
+        brand: { type: string, maxLength: 150 }
+        category: { type: string, maxLength: 100 }
+        ingredients: { type: string, maxLength: 5000 }
+        instructions: { type: string, maxLength: 3000 }
+        confirmed: { type: boolean }
+    BeautyProduct:
+      allOf:
+        - { $ref: "#/components/schemas/ProductInput" }
+        - type: object
+          required: [id, createdAt]
+          properties:
+            id: { type: integer }
+            createdAt: { type: string }
+    ProductPhotoInput:
+      type: object
+      required: [image, consent, language]
+      properties:
+        image: { type: string, maxLength: 12000000 }
+        backImage: { type: string, maxLength: 12000000 }
+        consent: { type: boolean }
+        language: { type: string, enum: [en, ar] }
+    ProductReading:
+      allOf:
+        - { $ref: "#/components/schemas/ProductInput" }
+        - type: object
+          required: [readable, note]
+          properties:
+            readable: { type: boolean }
+            note: { type: string }
+    RoutineInput:
+      type: object
+      required: [language, consent]
+      properties:
+        language: { type: string, enum: [en, ar] }
+        consent: { type: boolean }
+    RoutineStep:
+      type: object
+      required: [order, title, product, instructions, frequency, fromShelf]
+      properties:
+        order: { type: integer }
+        title: { type: string }
+        product: { type: string }
+        instructions: { type: string }
+        frequency: { type: string }
+        fromShelf: { type: boolean }
+    ProductSuggestion:
+      type: object
+      required: [category, reason, shoppingTip]
+      properties:
+        category: { type: string }
+        reason: { type: string }
+        shoppingTip: { type: string }
+    CatalogProduct:
+      type: object
+      required: [id, name, brand, imageUrl, sourceUrl, ingredients]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        brand: { type: string }
+        imageUrl: { type: ["string", "null"] }
+        sourceUrl: { type: string }
+        ingredients: { type: string }
+        description: { type: string }
+        instructions: { type: string }
+    CatalogGroup:
+      type: object
+      required: [category, reason, shoppingTip, status, products]
+      properties:
+        category: { type: string }
+        reason: { type: string }
+        shoppingTip: { type: string }
+        status: { type: string, enum: [available, empty, unavailable, unsupported] }
+        periods: { type: array, items: { type: string, enum: [morning, evening] } }
+        products: { type: array, items: { $ref: "#/components/schemas/CatalogProduct" } }
+    CatalogRecommendations:
+      type: object
+      required: [routineId, groups]
+      properties:
+        routineId: { type: ["integer", "null"] }
+        groups: { type: array, items: { $ref: "#/components/schemas/CatalogGroup" } }
+    BeautyRoutine:
+      type: object
+      required: [id, createdAt, title, morning, evening, warnings, recommendations, language]
+      properties:
+        id: { type: integer }
+        createdAt: { type: string }
+        title: { type: string }
+        morning: { type: array, items: { $ref: "#/components/schemas/RoutineStep" } }
+        evening: { type: array, items: { $ref: "#/components/schemas/RoutineStep" } }
+        warnings: { type: array, items: { type: string } }
+        recommendations: { type: array, items: { $ref: "#/components/schemas/ProductSuggestion" } }
+        language: { type: string }
+    ReminderSettings:
+      type: object
+      required: [enabled, morningTime, eveningTime, waterEnabled, waterInterval, timezone]
+      properties:
+        enabled: { type: boolean }
+        morningTime: { type: string, pattern: "^([01][0-9]|2[0-3]):[0-5][0-9]$" }
+        eveningTime: { type: string, pattern: "^([01][0-9]|2[0-3]):[0-5][0-9]$" }
+        waterEnabled: { type: boolean }
+        waterInterval: { type: integer, minimum: 30, maximum: 480 }
+        timezone: { type: string, minLength: 1, maxLength: 100 }
+        emailEnabled: { type: boolean, default: false }
+        days: { type: array, minItems: 1, maxItems: 7, uniqueItems: true, items: { type: integer, minimum: 1, maximum: 7 }, default: [1, 2, 3, 4, 5, 6, 7] }
+    LookInput:
+      type: object
+      required: [name, lipColor, blushColor, eyeColor, intensity, lipEnabled, blushEnabled, eyeEnabled]
+      properties:
+        name: { type: string, minLength: 1, maxLength: 100 }
+        lipColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$" }
+        blushColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$" }
+        eyeColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$" }
+        intensity: { type: number, minimum: 0, maximum: 1 }
+        lipIntensity: { type: number, minimum: 0, maximum: 1 }
+        blushIntensity: { type: number, minimum: 0, maximum: 1 }
+        eyeIntensity: { type: number, minimum: 0, maximum: 1 }
+        foundationIntensity: { type: number, minimum: 0, maximum: 1 }
+        concealerIntensity: { type: number, minimum: 0, maximum: 1 }
+        contourIntensity: { type: number, minimum: 0, maximum: 1 }
+        highlighterIntensity: { type: number, minimum: 0, maximum: 1 }
+        eyelinerIntensity: { type: number, minimum: 0, maximum: 1 }
+        lashesIntensity: { type: number, minimum: 0, maximum: 1 }
+        lipEnabled: { type: boolean }
+        blushEnabled: { type: boolean }
+        eyeEnabled: { type: boolean }
+        foundationColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$", default: "#c99b78" }
+        foundationEnabled: { type: boolean, default: false }
+        foundationCoverage: { type: string, enum: [light, medium, full], default: medium }
+        concealerColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$", default: "#dcb591" }
+        concealerEnabled: { type: boolean, default: false }
+        contourColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$", default: "#79533f" }
+        contourEnabled: { type: boolean, default: false }
+        highlighterColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$", default: "#f3d4aa" }
+        highlighterEnabled: { type: boolean, default: false }
+        eyelinerColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$", default: "#20191b" }
+        eyelinerEnabled: { type: boolean, default: false }
+        eyelinerStyle: { type: string, enum: [thin, classic, winged, catEye, smoky, graphic], default: classic }
+        lashesColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$", default: "#20191b" }
+        lashesEnabled: { type: boolean, default: false }
+        lashesStyle: { type: string, enum: [natural, wispy, volume, catEye, doll], default: natural }
+        browsEnabled: { type: boolean, default: false }
+        browsColor: { type: string, pattern: "^#[a-fA-F0-9]{6}$", default: "#5e4034" }
+        browsStyle: { type: string, enum: [natural, defined, feathered], default: natural }
+        browsIntensity: { type: number, minimum: 0, maximum: 1, default: 0.5 }
+        teethWhitening: { type: number, minimum: 0, maximum: 1, default: 0 }
+    MakeupLook:
+      allOf:
+        - { $ref: "#/components/schemas/LookInput" }
+        - type: object
+          required: [id, createdAt]
+          properties:
+            id: { type: integer }
+            createdAt: { type: string }

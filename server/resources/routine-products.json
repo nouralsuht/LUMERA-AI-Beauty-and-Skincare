@@ -1,0 +1,362 @@
+[
+  {
+    "id": "001014AN_01",
+    "name": "Cleanance كريم هيدرا المهدئ للبشرة المعرضة لحب الشباب 40mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638497276893655071/avene-001014an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-cleanance-hydra-soothing-moisturizer-anti-acne-treatments-p-001014an?st=01",
+    "category": "moisturizer",
+    "skin": "neutral"
+  },
+  {
+    "id": "000623AN_06",
+    "name": "كريم توليرانس كونترول ملطف للبشرة ومهدئ للبشرة 40mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638941393140633457/avene-000623an_06@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-skin-recovery-cream-d-e-f-i-calming-formula-p-000623an?st=06",
+    "category": "moisturizer",
+    "skin": "neutral"
+  },
+  {
+    "id": "000606AN_01",
+    "name": "Hydrance كريم الترطيب الخفيف 40mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638955193614793008/avene-000606an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-hydrance-light-hydrating-cream-normal-to-combination-sensitive-skin-p-000606an?st=01",
+    "category": "moisturizer",
+    "skin": "oily"
+  },
+  {
+    "id": "016051AN_06",
+    "name": "سائل الترطيب توليرانس هيدرا 10 المرطب 40mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638233394824569361/avene-016051an_06@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-tolerance-hydra-10-hydrating-fluid-p-016051an?st=06",
+    "category": "moisturizer",
+    "skin": "neutral"
+  },
+  {
+    "id": "010714AN_01",
+    "name": "Hydrance أكوا جل مرطب مائي-جل 50mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638890386829468229/avene-010714an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-hydrance-hydrating-aqua-cream-gel-p-010714an?st=01",
+    "category": "moisturizer",
+    "skin": "oily"
+  },
+  {
+    "id": "016050AN_06",
+    "name": "كريم الترطيب توليرانس هيدرا 10 المرطب 40mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638233394823944492/avene-016050an_06@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-tolerance-hydra-10-hydrating-cream-p-016050an?st=06",
+    "category": "moisturizer",
+    "skin": "dry"
+  },
+  {
+    "id": "014167AN_01",
+    "name": "سائل إنتينس بروتكت فائق المقاومة للماء 150mL SPF50+",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638856682859870367/avene-014167an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-intense-protect-ultra-water-resistant-fluid-spf50-p-014167an?st=01",
+    "category": "sunscreen",
+    "skin": "neutral"
+  },
+  {
+    "id": "000601AN_01",
+    "name": "منظف حليب لطيف بالحليب 200mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638755785298297943/avene-000601an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-gentle-milk-cleanser-dry-skins-p-000601an?st=01",
+    "category": "cleanser",
+    "skin": "dry"
+  },
+  {
+    "id": "016314AN_01",
+    "name": "Cleanance أكوا جل كريم 50mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-639033077826667706/avene-016314an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-cleanance-aqua-gel-p-016314an?st=01",
+    "category": "moisturizer",
+    "skin": "oily"
+  },
+  {
+    "id": "008413AN_01",
+    "name": "ليه إسنتييلز إسنتييلز مزيل مكياج العيون المكثف 125mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500864695909297/avene-008413an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-les-essentiels-sensible-eyes-intense-make-up-remover-p-008413an?st=01",
+    "category": "remover",
+    "skin": "neutral"
+  },
+  {
+    "id": "000602AN_01",
+    "name": "تونر لطيف 200mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638614946700324064/avene-000602an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-gentle-toner-dry-skins-p-000602an?st=01",
+    "category": "toner",
+    "skin": "dry"
+  },
+  {
+    "id": "001428AN_01",
+    "name": "سائل عالي الحماية للغاية خالي من العطور 50mL SPF50+",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638497260139312215/avene-001428an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-very-high-protection-emulsion-fragrance-free-spf50-p-001428an?st=01",
+    "category": "sunscreen",
+    "skin": "oily"
+  },
+  {
+    "id": "010209AN_01",
+    "name": "ليه إسنتييلز ليه إسنتييلز كريم مغذي مجدد غني 50mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500825515424243/avene-010209an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-les-essentiels-nourishing-revitalizing-cream-rich-p-010209an?st=01",
+    "category": "moisturizer",
+    "skin": "dry"
+  },
+  {
+    "id": "000622AN_03",
+    "name": "منظف «توليرانس» فائق النعومة للبشرة الحساسة والمتفاعلة 400mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-639184340913936824/avene-000622an_03@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-extremely-gentle-cleanser-lotion-p-000622an?st=03",
+    "category": "cleanser",
+    "skin": "neutral"
+  },
+  {
+    "id": "000603AN_01",
+    "name": "Hydrance كريم غني 40mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638270840206849628/avene-000603an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-hydrance-optimale-rich-hydrating-cream-dry-skin-p-000603an?st=01",
+    "category": "moisturizer",
+    "skin": "dry"
+  },
+  {
+    "id": "008412AN_01",
+    "name": "Cicalfate + إصلاح مرطب الشفاه والمناطق الواقعة فيها 12mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-639058896045131545/avene-008412an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-cicalfate-repairing-lip-balm-located-areas-p-008412an?st=01",
+    "category": "lip",
+    "skin": "neutral"
+  },
+  {
+    "id": "000600AN_01",
+    "name": "رغوة التنظيف 150mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638502384230789971/avene-000600an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-matifying-cleansing-foam-p-000600an?st=01",
+    "category": "cleanser",
+    "skin": "oily"
+  },
+  {
+    "id": "001431AN_01",
+    "name": "كريم معدني عالي الحماية جداً للبشرة غير المتسامحة 50mL SPF50+",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500908002771985/avene-001431an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-very-high-protection-mineral-cream-intolerant-skin-spf50-p-001431an?st=01",
+    "category": "sunscreen",
+    "skin": "neutral"
+  },
+  {
+    "id": "000910AN_01",
+    "name": "كريم كريم بارد للبشرة الجافة جداً 100mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638497460924424258/avene-000910an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-cold-cream-cream-very-dry-sensitive-skin-p-000910an?st=01",
+    "category": "moisturizer",
+    "skin": "dry"
+  },
+  {
+    "id": "017510AN_01",
+    "name": "واقي شمسي فائق السوائل 50mL No Color SPF50+",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-639161000719116413/avene-017510an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-haute-protection-ultra-fluid-sunscreen-p-017510an?st=01",
+    "category": "sunscreen",
+    "skin": "neutral"
+  },
+  {
+    "id": "000837AN_01",
+    "name": "Cleanance جل منظف للبشرة الدهنية 200mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638234736967774529/avene-000837an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-cleanance-cleansing-gel-oily-blemish-prone-skin-p-000837an?st=01",
+    "category": "cleanser",
+    "skin": "oily"
+  },
+  {
+    "id": "001429AN_01",
+    "name": "ريفليكس سولير للبشرة الحساسة 30mL SPF50+",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638233394776709243/avene-001429an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-sun-protection-sensitive-skin-reflexe-solaire-spf-50-p-001429an?st=01",
+    "category": "sunscreen",
+    "skin": "neutral"
+  },
+  {
+    "id": "017459AN_01",
+    "name": "Hydrance مصل الترطيب المركّز المعزّز للترطيب المعزز 30mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500736147541288/avene-017459an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-hydrance-boost-concentrated-hydrating-serum-p-017459an?st=01",
+    "category": "serum",
+    "skin": "neutral"
+  },
+  {
+    "id": "001427AN_01",
+    "name": "كريم حماية عالية جداً خالي من العطور 50mL SPF50+",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638233394775459525/avene-001427an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-very-high-protection-cream-fragrance-free-spf50-p-001427an?st=01",
+    "category": "sunscreen",
+    "skin": "dry"
+  },
+  {
+    "id": "001434AN_04",
+    "name": "ألترا ستيك واقي الشمس الخفي ألترا ستيك 45g SPF50",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-639076333159338939/avene-001434an_04@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-suncare-sensitive-skin-lip-balm-spf-30-p-001434an?st=04",
+    "category": "lip",
+    "skin": "neutral"
+  },
+  {
+    "id": "016052AN_01",
+    "name": "سيكالفيت + جل منقي منظف منظف 200mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500745950269852/avene-016052an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-cicalfate-purifying-cleansing-gel-p-016052an?st=01",
+    "category": "cleanser",
+    "skin": "neutral"
+  },
+  {
+    "id": "000617AN_01",
+    "name": "كريم ملطف لمحيط العينين ملطف للعينين 15mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-639045855363265306/avene-000617an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-soothing-eye-contour-cream-p-000617an?st=01",
+    "category": "eye",
+    "skin": "neutral"
+  },
+  {
+    "id": "000624AN_04",
+    "name": "بلسم ملطف وملطف للبشرة ومهدئ للبشرة ومريح للبشرة 40mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638495547036134399/avene-000624an_04@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-rich-skin-recovery-cream-defi-p-000624an?st=04",
+    "category": "moisturizer",
+    "skin": "dry"
+  },
+  {
+    "id": "006300AN_01",
+    "name": "سائل معدني للبشرة غير المتسامحة 40mL No Color SPF50",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500883073413955/avene-006300an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-sun-mineral-fluid-intolerant-skins-spf50-p-006300an?st=01",
+    "category": "sunscreen",
+    "skin": "neutral"
+  },
+  {
+    "id": "010207AN_01",
+    "name": "كريم ليه إسنتييلز ليه إسنتييلز كريم مغذي مجدد حيوي 50mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500829754689762/avene-010207an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-les-essentiels-nourishing-revitalizing-cream-p-010207an?st=01",
+    "category": "moisturizer",
+    "skin": "neutral"
+  },
+  {
+    "id": "001336AN_01",
+    "name": "سائل حماية عالية جداً 50mL No Color SPF50+",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500915024486747/avene-001336an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-very-high-protection-emulsion-spf50-p-001336an?st=01",
+    "category": "sunscreen",
+    "skin": "neutral"
+  },
+  {
+    "id": "000608AN_01",
+    "name": "Hydrance كريم الترطيب 40mL SPF30",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638901587465099410/avene-000608an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-hydrance-hydrating-cream-spf30-p-000608an?st=01",
+    "category": "sunscreen",
+    "skin": "neutral"
+  },
+  {
+    "id": "000616AN_01",
+    "name": "مزيل مكياج العيون اللطيف 125mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500687637117983/avene-000616an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-gentle-eye-make-up-remover-p-000616an?st=01",
+    "category": "remover",
+    "skin": "neutral"
+  },
+  {
+    "id": "000908AN_01",
+    "name": "مرطب الشفاه بالكريم البارد 4g",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638234741112689492/avene-000908an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-cold-cream-lip-balm-p-000908an?st=01",
+    "category": "lip",
+    "skin": "neutral"
+  },
+  {
+    "id": "016875AN_02",
+    "name": "ماء الميسيلار 400mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638737431416216941/avene-016875an_02@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-les-essentiels-micellar-water-p-016875an?st=02",
+    "category": "cleanser",
+    "skin": "neutral"
+  },
+  {
+    "id": "001330AN_01",
+    "name": "كريم الحماية العالية جداً 50mL SPF50+",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500921774080886/avene-001330an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-very-high-protection-cream-spf50-p-001330an?st=01",
+    "category": "sunscreen",
+    "skin": "neutral"
+  },
+  {
+    "id": "007463AN_02",
+    "name": "3 في 1 مزيل مكياج سائل 3 في 1 للبشرة الحساسة والوجه والعيون 200mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638500873850644600/avene-007463an_02@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-3-in-1-fluid-make-up-remover-sensitive-face-eyes-p-007463an?st=02",
+    "category": "remover",
+    "skin": "neutral"
+  },
+  {
+    "id": "004369AN_01",
+    "name": "عصا العناية بالشفاه 4g",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638233394783953885/avene-004369an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-sensitive-lips-care-labial-stick-p-004369an?st=01",
+    "category": "lip",
+    "skin": "neutral"
+  },
+  {
+    "id": "001015AN_01",
+    "name": "Cleanance كريم هيدرا المنظف الملطف هيدرا 200mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638466072654692412/avene-001015an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-cleanance-hydra-soothing-cleansing-cream-acne-prone-skin-p-001015an?st=01",
+    "category": "cleanser",
+    "skin": "neutral"
+  },
+  {
+    "id": "001116AN_01",
+    "name": "Cleanance ماء ميسيلار للبشرة الدهنية 400mL",
+    "brand": "AVÈNE",
+    "imageUrl": "https://static.sweetcare.com/img/prd/160/v-638234749191919142/avene-001116an_01@2x.webp",
+    "sourceUrl": "https://www.sweetcare.com/jo/avene-cleanance-micellar-water-oily-skin-p-001116an?st=01",
+    "category": "cleanser",
+    "skin": "oily"
+  }
+]

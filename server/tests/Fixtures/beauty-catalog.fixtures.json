@@ -1,0 +1,379 @@
+{
+  "profiles": {
+    "sensitiveDry": {
+      "skinFeel": "Tight or dry",
+      "sensitivity": "Reacts easily",
+      "concerns": ["Dryness"],
+      "currentCare": "none",
+      "lifestyle": "indoors",
+      "safety": "none",
+      "language": "en",
+      "budget": "",
+      "country": ""
+    },
+    "oily": {
+      "skinFeel": "Shiny all over",
+      "sensitivity": "Rarely reacts",
+      "concerns": ["Oiliness"],
+      "currentCare": "none",
+      "lifestyle": "indoors",
+      "safety": "none",
+      "language": "en",
+      "budget": "",
+      "country": ""
+    }
+  },
+  "products": {
+    "gentleMoisturizer": {
+      "code": "3337875598996",
+      "product_name": "Gentle Facial Moisturizer Cream",
+      "brands": "Example",
+      "ingredients_text": "Aqua, Glycerin, Ceramide NP",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/333/787/559/8996/front_en.1.200.jpg",
+      "categories_tags": []
+    },
+    "duplicateGentleMoisturizer": {
+      "code": "3337875598996",
+      "product_name": "Duplicate Facial Moisturizer Cream",
+      "brands": "Other Brand",
+      "ingredients_text": "Aqua, Glycerin",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/333/787/559/8996/front_en.1.200.jpg",
+      "categories_tags": []
+    },
+    "unsafeHostImage": {
+      "code": "12345678",
+      "product_name": "Facial Moisturizer",
+      "brands": "Unsafe Host",
+      "ingredients_text": "Aqua, Glycerin",
+      "image_front_small_url": "https://evil.example/images/products/123/456/front.jpg",
+      "categories_tags": []
+    },
+    "unsafeHttpImage": {
+      "code": "12345679",
+      "product_name": "Facial Moisturizer",
+      "brands": "Unsafe HTTP",
+      "ingredients_text": "Aqua, Glycerin",
+      "image_front_small_url": "http://images.openbeautyfacts.org/images/products/123/456/front.jpg",
+      "categories_tags": []
+    },
+    "unsafeImagePath": {
+      "code": "12345670",
+      "product_name": "Facial Moisturizer",
+      "brands": "Unsafe Path",
+      "ingredients_text": "Aqua, Glycerin",
+      "image_front_small_url": "https://images.openbeautyfacts.org/unapproved/123/456/front.jpg",
+      "categories_tags": []
+    },
+    "fragrancedMoisturizer": {
+      "code": "22334455",
+      "product_name": "Facial Moisturizer Cream",
+      "brands": "Sensitive Test",
+      "ingredients_text": "Aqua, Parfum",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/223/344/55/front.jpg",
+      "categories_tags": []
+    },
+    "missingIngredientsMoisturizer": {
+      "code": "22334456",
+      "product_name": "Facial Moisturizer",
+      "brands": "Sensitive Test",
+      "ingredients_text": "",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/223/344/56/front.jpg",
+      "categories_tags": []
+    },
+    "bodyMoisturizer": {
+      "code": "22334457",
+      "product_name": "Body moisturizer",
+      "brands": "Sensitive Test",
+      "ingredients_text": "Aqua, Glycerin",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/223/344/57/front.jpg",
+      "categories_tags": []
+    },
+    "retinolMoisturizer": {
+      "code": "22334458",
+      "product_name": "Retinol facial cream",
+      "brands": "Sensitive Test",
+      "ingredients_text": "Aqua, Glycerin",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/223/344/58/front.jpg",
+      "categories_tags": []
+    },
+    "salicylicMoisturizer": {
+      "code": "22334459",
+      "product_name": "Gentle Facial Moisturizer",
+      "brands": "Sensitive Test",
+      "ingredients_text": "Aqua, Salicylic Acid",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/223/344/59/front.jpg",
+      "categories_tags": []
+    },
+    "spfMoisturizer": {
+      "code": "22334460",
+      "product_name": "Facial Moisturizer SPF 35",
+      "brands": "Sensitive Test",
+      "ingredients_text": "Aqua, Glycerin",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/223/344/60/front.jpg",
+      "categories_tags": []
+    },
+    "sunscreen15": {
+      "code": "87654321",
+      "product_name": "Facial Sunscreen SPF 15",
+      "brands": "Sun Test",
+      "ingredients_text": "Zinc Oxide, Aqua",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/876/543/21/front.jpg",
+      "categories_tags": []
+    },
+    "sunscreen29": {
+      "code": "87654322",
+      "product_name": "Facial Sunscreen SPF 29",
+      "brands": "Sun Test",
+      "ingredients_text": "Zinc Oxide, Aqua",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/876/543/22/front.jpg",
+      "categories_tags": []
+    },
+    "sunscreen30": {
+      "code": "87654323",
+      "product_name": "Facial Sunscreen SPF 30",
+      "brands": "Sun Test",
+      "ingredients_text": "Zinc Oxide, Aqua",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/876/543/23/front.jpg",
+      "categories_tags": []
+    },
+    "sunscreen50": {
+      "code": "87654324",
+      "product_name": "Facial Sunscreen SPF 50",
+      "brands": "Sun Test",
+      "ingredients_text": "Zinc Oxide, Aqua",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/876/543/24/front.jpg",
+      "categories_tags": []
+    },
+    "sunscreen100": {
+      "code": "87654325",
+      "product_name": "Facial Sunscreen SPF 100",
+      "brands": "Sun Test",
+      "ingredients_text": "Zinc Oxide, Aqua",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/876/543/25/front.jpg",
+      "categories_tags": []
+    },
+    "sunscreen101": {
+      "code": "87654326",
+      "product_name": "Facial Sunscreen SPF 101",
+      "brands": "Sun Test",
+      "ingredients_text": "Zinc Oxide, Aqua",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/876/543/26/front.jpg",
+      "categories_tags": []
+    },
+    "lightGelMoisturizer": {
+      "code": "4001234567890",
+      "product_name": "Light Gel Facial Moisturizer",
+      "brands": "Example",
+      "ingredients_text": "Aqua, Glycerin",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/400/123/456/7890/front.jpg",
+      "categories_tags": []
+    },
+    "neutralFacialMoisturizer": {
+      "code": "44444444",
+      "product_name": "Facial Moisturizer",
+      "brands": "Example",
+      "ingredients_text": "Aqua, Glycerin",
+      "image_front_small_url": "https://images.openbeautyfacts.org/images/products/444/444/44/front.jpg",
+      "categories_tags": []
+    }
+  },
+  "categoryCases": [
+    { "name": "English cleanser", "input": "Gentle facial cleanser", "expected": "cleanser" },
+    { "name": "Arabic cleanser", "input": "غسول لطيف", "expected": "cleanser" },
+    { "name": "English moisturizer", "input": "Facial moisturizer", "expected": "moisturizer" },
+    { "name": "Arabic moisturizer", "input": "مرطّب لطيف", "expected": "moisturizer" },
+    { "name": "Arabic sunscreen", "input": "واقي الشمس", "expected": "sunscreen" },
+    { "name": "SPF takes precedence over moisturizer", "input": "Daily moisturizer SPF 50", "expected": "sunscreen" },
+    { "name": "Unsupported treatment", "input": "Retinol serum", "expected": null }
+  ],
+  "selectionCases": [
+    {
+      "name": "deduplicates products by barcode",
+      "category": "moisturizer",
+      "profile": "sensitiveDry",
+      "rows": ["gentleMoisturizer", "duplicateGentleMoisturizer"],
+      "expected": [
+        {
+          "id": "3337875598996",
+          "name": "Gentle Facial Moisturizer Cream",
+          "brand": "Example",
+          "imageUrl": "https://images.openbeautyfacts.org/images/products/333/787/559/8996/front_en.1.200.jpg",
+          "ingredients": "Aqua, Glycerin, Ceramide NP",
+          "sourceUrl": "https://world.openbeautyfacts.org/product/3337875598996"
+        }
+      ]
+    },
+    {
+      "name": "rejects unsafe image hosts protocols and paths",
+      "category": "moisturizer",
+      "profile": "sensitiveDry",
+      "rows": ["unsafeHostImage", "unsafeHttpImage", "unsafeImagePath"],
+      "expected": [
+        {
+          "id": "12345678",
+          "name": "Facial Moisturizer",
+          "brand": "Unsafe Host",
+          "imageUrl": null,
+          "ingredients": "Aqua, Glycerin",
+          "sourceUrl": "https://world.openbeautyfacts.org/product/12345678"
+        },
+        {
+          "id": "12345679",
+          "name": "Facial Moisturizer",
+          "brand": "Unsafe HTTP",
+          "imageUrl": null,
+          "ingredients": "Aqua, Glycerin",
+          "sourceUrl": "https://world.openbeautyfacts.org/product/12345679"
+        },
+        {
+          "id": "12345670",
+          "name": "Facial Moisturizer",
+          "brand": "Unsafe Path",
+          "imageUrl": null,
+          "ingredients": "Aqua, Glycerin",
+          "sourceUrl": "https://world.openbeautyfacts.org/product/12345670"
+        }
+      ]
+    },
+    {
+      "name": "filters fragrance unknown ingredients body products and actives for sensitive skin",
+      "category": "moisturizer",
+      "profile": "sensitiveDry",
+      "rows": [
+        "fragrancedMoisturizer",
+        "missingIngredientsMoisturizer",
+        "bodyMoisturizer",
+        "retinolMoisturizer",
+        "salicylicMoisturizer",
+        "spfMoisturizer"
+      ],
+      "expected": []
+    },
+    {
+      "name": "requires SPF from 30 through 100",
+      "category": "sunscreen",
+      "profile": "sensitiveDry",
+      "rows": ["sunscreen15", "sunscreen29", "sunscreen30", "sunscreen50", "sunscreen100", "sunscreen101"],
+      "expected": [
+        {
+          "id": "87654323",
+          "name": "Facial Sunscreen SPF 30",
+          "brand": "Sun Test",
+          "imageUrl": "https://images.openbeautyfacts.org/images/products/876/543/23/front.jpg",
+          "ingredients": "Zinc Oxide, Aqua",
+          "sourceUrl": "https://world.openbeautyfacts.org/product/87654323"
+        },
+        {
+          "id": "87654324",
+          "name": "Facial Sunscreen SPF 50",
+          "brand": "Sun Test",
+          "imageUrl": "https://images.openbeautyfacts.org/images/products/876/543/24/front.jpg",
+          "ingredients": "Zinc Oxide, Aqua",
+          "sourceUrl": "https://world.openbeautyfacts.org/product/87654324"
+        },
+        {
+          "id": "87654325",
+          "name": "Facial Sunscreen SPF 100",
+          "brand": "Sun Test",
+          "imageUrl": "https://images.openbeautyfacts.org/images/products/876/543/25/front.jpg",
+          "ingredients": "Zinc Oxide, Aqua",
+          "sourceUrl": "https://world.openbeautyfacts.org/product/87654325"
+        }
+      ]
+    },
+    {
+      "name": "ranks hydration higher for dry skin and gel higher for oily skin",
+      "category": "moisturizer",
+      "rows": ["gentleMoisturizer", "lightGelMoisturizer", "neutralFacialMoisturizer"],
+      "expectedByProfile": {
+        "sensitiveDry": [
+          {
+            "id": "3337875598996",
+            "name": "Gentle Facial Moisturizer Cream",
+            "brand": "Example",
+            "imageUrl": "https://images.openbeautyfacts.org/images/products/333/787/559/8996/front_en.1.200.jpg",
+            "ingredients": "Aqua, Glycerin, Ceramide NP",
+            "sourceUrl": "https://world.openbeautyfacts.org/product/3337875598996"
+          },
+          {
+            "id": "4001234567890",
+            "name": "Light Gel Facial Moisturizer",
+            "brand": "Example",
+            "imageUrl": "https://images.openbeautyfacts.org/images/products/400/123/456/7890/front.jpg",
+            "ingredients": "Aqua, Glycerin",
+            "sourceUrl": "https://world.openbeautyfacts.org/product/4001234567890"
+          },
+          {
+            "id": "44444444",
+            "name": "Facial Moisturizer",
+            "brand": "Example",
+            "imageUrl": "https://images.openbeautyfacts.org/images/products/444/444/44/front.jpg",
+            "ingredients": "Aqua, Glycerin",
+            "sourceUrl": "https://world.openbeautyfacts.org/product/44444444"
+          }
+        ],
+        "oily": [
+          {
+            "id": "4001234567890",
+            "name": "Light Gel Facial Moisturizer",
+            "brand": "Example",
+            "imageUrl": "https://images.openbeautyfacts.org/images/products/400/123/456/7890/front.jpg",
+            "ingredients": "Aqua, Glycerin",
+            "sourceUrl": "https://world.openbeautyfacts.org/product/4001234567890"
+          },
+          {
+            "id": "3337875598996",
+            "name": "Gentle Facial Moisturizer Cream",
+            "brand": "Example",
+            "imageUrl": "https://images.openbeautyfacts.org/images/products/333/787/559/8996/front_en.1.200.jpg",
+            "ingredients": "Aqua, Glycerin, Ceramide NP",
+            "sourceUrl": "https://world.openbeautyfacts.org/product/3337875598996"
+          },
+          {
+            "id": "44444444",
+            "name": "Facial Moisturizer",
+            "brand": "Example",
+            "imageUrl": "https://images.openbeautyfacts.org/images/products/444/444/44/front.jpg",
+            "ingredients": "Aqua, Glycerin",
+            "sourceUrl": "https://world.openbeautyfacts.org/product/44444444"
+          }
+        ]
+      }
+    }
+  ],
+  "recommendationCases": [
+    {
+      "name": "returns available products",
+      "suggestion": { "category": "مرطب لطيف", "reason": "For dry skin", "shoppingTip": "Compare exact labels" },
+      "profile": "sensitiveDry",
+      "providerStatus": 200,
+      "providerSearchCategory": "moisturizer",
+      "productCase": "deduplicates products by barcode",
+      "expectedStatus": "available"
+    },
+    {
+      "name": "distinguishes unavailable products",
+      "suggestion": { "category": "Moisturizer", "reason": "", "shoppingTip": "" },
+      "profile": "sensitiveDry",
+      "providerStatus": 503,
+      "providerSearchCategory": "moisturizer",
+      "expectedStatus": "unavailable"
+    },
+    {
+      "name": "distinguishes empty results",
+      "suggestion": { "category": "Moisturizer", "reason": "", "shoppingTip": "" },
+      "profile": "sensitiveDry",
+      "providerStatus": 200,
+      "providerSearchCategory": "moisturizer",
+      "expectedStatus": "empty"
+    },
+    {
+      "name": "marks unsupported categories without requesting products",
+      "suggestion": { "category": "Retinol serum", "reason": "", "shoppingTip": "" },
+      "profile": "sensitiveDry",
+      "providerStatus": null,
+      "providerSearchCategory": null,
+      "expectedStatus": "unsupported"
+    }
+  ]
+}
